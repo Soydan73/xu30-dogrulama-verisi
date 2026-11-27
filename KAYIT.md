@@ -66,3 +66,8 @@
 - 2026-05-05 → 2026-11-19, 137 gün · M1 95942 · M15 6757 · H1 1884 · D1 137
 - Yeni günler: 2026-11-16, 2026-11-17, 2026-11-18, 2026-11-19 · önceki kimlik: XU30-2026-11-13-c2126454
 - SHA-256 künyeyle eşleşti · betik v2.01 · veri_akisi v1.01 · bilgisayar SOYDAN
+
+## 2026-11-27 18:08 — XU30-2026-11-26-d9e2e506
+- 2026-05-05 → 2026-11-26, 142 gün · M1 99712 · M15 7012 · H1 1954 · D1 142
+- Yeni günler: 2026-11-20, 2026-11-23, 2026-11-24, 2026-11-25, 2026-11-26 · önceki kimlik: XU30-2026-11-19-dd78de55
+- SHA-256 künyeyle eşleşti · betik v2.01 · veri_akisi v1.01 · bilgisayar SOYDAN
