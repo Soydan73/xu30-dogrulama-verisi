@@ -1,17 +1,17 @@
 {
   "betik_surumu": "2.01",
-  "olusturma": "2026-12-11T18:23:09",
+  "olusturma": "2026-12-24T18:07:51",
   "kaynak_klasor": "G:\\Drive'ım\\Veriseti",
-  "kaynak_dosya_sayisi": 152,
-  "son_kaynak_dosya": "XU30_YAKINVADE_202612100930_202612102259.csv",
+  "kaynak_dosya_sayisi": 161,
+  "son_kaynak_dosya": "XU30_YAKINVADE_202612230930_202612232259.csv",
   "ilk_gun": "2026-05-05",
-  "son_gun": "2026-12-10",
-  "gun_sayisi": 152,
+  "son_gun": "2026-12-23",
+  "gun_sayisi": 161,
   "satir": {
-    "M1": 107153,
-    "M15": 7522,
-    "H1": 2094,
-    "D1": 152
+    "M1": 113879,
+    "M15": 7981,
+    "H1": 2220,
+    "D1": 161
   },
   "devir_suphesi_gunleri": [
     "2026-05-22",
@@ -28,29 +28,28 @@
   },
   "gerileme": {
     "onceki_surum": true,
-    "onceki_gun_sayisi": 142,
+    "onceki_gun_sayisi": 152,
     "kaybolan_gunler": [],
     "degisen_gunler": [],
     "yeni_gunler": [
-      "2026-11-27",
-      "2026-11-30",
-      "2026-12-01",
-      "2026-12-02",
-      "2026-12-03",
-      "2026-12-04",
-      "2026-12-07",
-      "2026-12-08",
-      "2026-12-09",
-      "2026-12-10"
+      "2026-12-11",
+      "2026-12-14",
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-21",
+      "2026-12-22",
+      "2026-12-23"
     ]
   },
   "sorunlu_dosyalar": [],
   "sha256": {
-    "XU30_M1_birlesik.csv": "1efda09194ed886d3500d6d2f5dc25dbf4c4eef42118a730e6ac780fd5425c91",
-    "XU30_M15.csv": "b5dd606d812a754e510f135f7bc1c3ebaba50d2b7971686e858de7ff0a74aaae",
-    "XU30_H1.csv": "e004de26243ccadd316f1d40874aece5f1dd1fbbf6111e9971cdbf7ffac29621",
-    "XU30_D1.csv": "621598560d591968197fbb0110cbdcc319d542a3efa5f2b5eec9c2536261325d"
+    "XU30_M1_birlesik.csv": "ac1c4ac161b0044d8fd702ed469d4a4cf06ee7db9e9b1b33c400539294f71180",
+    "XU30_M15.csv": "db8178b8dfc4cba0009c16768e60f97b8f9d7b070262306fcbdb7efe963d0822",
+    "XU30_H1.csv": "7cd2a40dde9ff1aa9267a96e579ddabddc8b4929851bcd72616dda8a98029de7",
+    "XU30_D1.csv": "79d2de6a4079931dcb572ee4d5cb20381e6e8889a807bbb2e1c18a999ed1d9a1"
   },
   "durum": "TEMIZ",
-  "veriseti_kimligi": "XU30-2026-12-10-1efda091"
+  "veriseti_kimligi": "XU30-2026-12-23-ac1c4ac1"
 }
